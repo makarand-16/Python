@@ -1,0 +1,13 @@
+#Check weather its Prime or Not-Prime
+
+num = int(input("Enter Number to Check Prime or Not:"))
+
+count = 0
+for i in range(1,num+1):
+    if num%i==0:
+        count = count+1
+
+if count == 2:
+    print(num,"is prime")
+else:
+    print(num,"is not prime")
